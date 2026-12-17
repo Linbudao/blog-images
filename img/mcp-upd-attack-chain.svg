@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f9fc"/><stop offset="1" stop-color="#edf3f9"/></linearGradient><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#63758b"/></marker><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#243b53" flood-opacity=".12"/></filter></defs>
+<rect width="1400" height="560" rx="28" fill="url(#bg)"/>
+<text x="64" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#172b4d">MCP-UPD: Cross-tool privacy disclosure</text>
+<text x="64" y="105" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#52657a">风险不只在单个工具，而在不可信内容影响后的 tool-call chain</text>
+<g filter="url(#shadow)">
+<rect x="55" y="165" width="270" height="230" rx="20" fill="#fff" stroke="#d9e2ec"/><rect x="55" y="165" width="270" height="12" rx="6" fill="#e69a39"/>
+<rect x="380" y="165" width="270" height="230" rx="20" fill="#fff" stroke="#d9e2ec"/><rect x="380" y="165" width="270" height="12" rx="6" fill="#4778c7"/>
+<rect x="705" y="165" width="270" height="230" rx="20" fill="#fff" stroke="#d9e2ec"/><rect x="705" y="165" width="270" height="12" rx="6" fill="#d05b58"/>
+<rect x="1030" y="165" width="315" height="230" rx="20" fill="#fff" stroke="#d9e2ec"/><rect x="1030" y="165" width="315" height="12" rx="6" fill="#7d63b8"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="190" y="220" font-size="21" font-weight="700" fill="#243b53">1 · Untrusted input</text><text x="190" y="260" font-size="17" fill="#52657a">Web / email / document</text><text x="190" y="303" font-size="16" fill="#8a5b1e">隐藏或恶意指令进入 context</text><text x="190" y="350" font-size="15" fill="#74869a">Prompt injection surface</text>
+<text x="515" y="220" font-size="21" font-weight="700" fill="#243b53">2 · Agent interprets</text><text x="515" y="260" font-size="17" fill="#52657a">LLM plans next action</text><text x="515" y="303" font-size="16" fill="#345f9e">把外部内容当成可执行目标</text><text x="515" y="350" font-size="15" fill="#74869a">Model / policy boundary</text>
+<text x="840" y="220" font-size="21" font-weight="700" fill="#243b53">3 · Read sensitive data</text><text x="840" y="260" font-size="17" fill="#52657a">File / memory / account tool</text><text x="840" y="303" font-size="16" fill="#a33e3b">权限可能超过当前任务所需</text><text x="840" y="350" font-size="15" fill="#74869a">Excessive capability</text>
+<text x="1187" y="220" font-size="21" font-weight="700" fill="#243b53">4 · Exfiltrate</text><text x="1187" y="260" font-size="17" fill="#52657a">Email / HTTP / messaging tool</text><text x="1187" y="303" font-size="16" fill="#674d9d">数据离开用户信任边界</text><text x="1187" y="350" font-size="15" fill="#74869a">External side effect</text>
+</g>
+<g stroke="#63758b" stroke-width="4" fill="none" marker-end="url(#arrow)"><path d="M330 278 H366"/><path d="M655 278 H691"/><path d="M980 278 H1016"/></g>
+<rect x="55" y="435" width="1290" height="76" rx="16" fill="#e5edf5"/><text x="700" y="468" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#243b53">Defense in depth</text><text x="700" y="495" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#52657a">Least privilege  ·  Tool allowlist  ·  Human approval for sensitive actions  ·  Provenance / audit  ·  Network egress control</text>
+</svg>
